@@ -68,6 +68,7 @@
     border-radius: 22px;
     background: #f8d8ec;
     font-family: DynaPuff;
+    text-align: center;
 }
 
 .input-area button {
@@ -92,6 +93,11 @@
 
 .todos-container {
     font-family: DynaPuff;
+    width: 100%;
+}
+
+#task-list {
+    width: 100%;
 }
 
 #task-list li {
@@ -106,7 +112,9 @@
     color: #fff;
     position: relative;
     transition: box-shadow 0.2s ease;
-    border: #fabffd;
+    border: solid #fabffd;
+    gap: 10px;
+    width: 100%;
 }
 
 #task-list li:hover {
@@ -116,7 +124,7 @@
 #task-list li .checkbox {
     min-width: 20px;
     height: 20px;
-    border: 2px solid #fabffd;
+    border: 2px solid #fb6da4;
     background: transparent;
     border-radius: 50%;
     appearance: none;
@@ -130,7 +138,8 @@
 }
 
 #task-list li .checkbox:checked::before {
-    content: '\2713';
+    content: '\2661';
+
     color: #fff;
     display: flex;
     justify-content: center;
@@ -143,3 +152,29 @@
     margin-left: 10px;
     word-wrap: break-word;
 }
+
+.task-buttons {
+    display: flex;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.task-buttons button {
+    background: #fb6da4;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    color: #fff;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-buttons button:hover {
+    transform: scale(1.2);
+}
+

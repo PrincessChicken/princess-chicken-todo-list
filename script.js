@@ -3,6 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const addTaskBtn = document.getElementById('add-task-btn');
     const taskList = document.getElementById('task-list');
     const emptyImage = document.querySelector('.empty-image');
+    const todosContainer = document.querySelector('.todoscontainer');
 
 const toggleEmptyState = () => {
     if (taskList.children.length === 0) {
@@ -12,6 +13,7 @@ const toggleEmptyState = () => {
         emptyImage.style.display = 'block';
         emptyImage.classList.add('small');
     }
+    todosContainer.style.width = taskList.children.length > 0 ? '100%' : '50%';
 };
         /* JUST IN CASE I NEED IT!!!! emptyImage.style.display = taskList.children.length === 0 ? 'block' : 'none';*/
         
@@ -29,6 +31,10 @@ const toggleEmptyState = () => {
         li.innerHTML = `
         <input type="checkbox" class="checkbox">
         <span>${taskText}</span>
+        <div class="task-buttons">
+            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+        </div>
         `;
         
         /*li.textContent = taskText;*/
